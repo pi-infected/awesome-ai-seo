@@ -293,6 +293,7 @@ Agents that execute the production layer of a programmatic SEO system — runnin
 - **[n8n](https://n8n.io)** 🟡 🔓 — Workflow automation with native AI nodes; great for SEO orchestration.
 - **[Make.com](https://www.make.com)** 🟡 — Visual automation with AI integrations.
 - **[Zapier AI Actions](https://zapier.com/ai)** 🟡 — Hosted automation with AI components.
+- **[NotFair](https://github.com/nowork-studio/NotFair)** 🟢 🔓 — Open-source Claude Code skills for SEO and GEO that pull live data through Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 
 ---
 
