@@ -225,6 +225,7 @@ Schema markup is now critical: AI assistants rely on it more than Google does fo
 
 Crawl, render, indexation, performance — the foundation under everything else.
 
+- **[AnswerLens](https://app.sfdj.net)** 🟡 — Audits B2B SaaS public evidence across crawlable pages, pricing, comparison, proof, docs, metadata, schema, and llms.txt, then turns visible gaps into a source-backed fix plan.
 - **[Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/)** 🟡 — Desktop crawler. Free up to 500 URLs.
 - **[Sitebulb](https://sitebulb.com)** 🔴 — Visual technical SEO auditor.
 - **[Lumar (formerly DeepCrawl)](https://www.lumar.io)** 🔴 — Enterprise crawl monitoring.
