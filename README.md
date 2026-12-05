@@ -438,6 +438,7 @@ The high-signal newsletters working SEO operators actually read.
 - **[Detailed (Glen Allsopp)](https://detailed.com)** 🟢 — Industry-specific SEO insight.
 - **[Search Engine Land Daily](https://searchengineland.com)** 🟢 — Daily SEO industry email.
 - **[Wynter — B2B Marketing](https://wynter.com/blog)** 🟢 — Adjacent but high-signal for SaaS SEO.
+- **[AI Search Signals Newsletter](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7500000358623166464)** 🟢 — Covers AI search experiments, answer citations, and how to measure brand visibility.
 
 ---
 
@@ -546,6 +547,7 @@ Where practitioners discuss what's working right now.
 - **[Twitter/X #SEO](https://x.com/search?q=%23SEO)** 🟢 — Real-time conversations.
 - **[LinkedIn SEO group](https://www.linkedin.com)** 🟢 — Where most B2B SEO practitioners now post.
 - **[Build in Public](https://x.com/search?q=%23buildinpublic)** 🟢 — Indie founder community where SEO-as-acquisition is discussed openly.
+- **[The GEO Community](https://thegeocommunity.com/)** 🟢 — A practitioner community with public GEO guides, research, and experiments on AI search visibility.
 
 ---
 
