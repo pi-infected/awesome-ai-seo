@@ -279,6 +279,7 @@ Tools dedicated to tracking how often your brand appears in AI assistant answers
 - **[Semrush AI Toolkit](https://www.semrush.com)** 🔴 — AI Overview tracking, integrated.
 - **[SE Ranking AI Search Tracker](https://seranking.com)** 🔴 — AI Overview + AI Mode tracking module.
 - **[Writesonic AI Optimizer](https://writesonic.com)** 🔴 — Content optimization for AI assistant citations.
+- **[Am I the Answer](https://amitheanswer.com)** 🟡 — AI visibility audit that checks whether ChatGPT, Perplexity, Google AI Overviews and Claude name a local business, and which competitors they recommend instead.
 
 ---
 
